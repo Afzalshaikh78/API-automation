@@ -1,7 +1,4 @@
-
 import requests
-
-
 class APIClient:
 
     def __init__(self, base_url):
@@ -54,3 +51,4 @@ class APIClient:
             },
             timeout=self.timeout
         )
+
